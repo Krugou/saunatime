@@ -24,9 +24,9 @@
   "homepage": "https://github.com/Krugou/electricprice#readme",
   "private": "true",
   "dependencies": {
-    "astro": "7.3.8"
+    "astro": "7.5.3"
   },
   "devDependencies": {
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
